@@ -15,11 +15,11 @@
             "id": 184456251,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-12-01T20:18:53Z",
-            "open_issues": 7228,
+            "last_commit": "2026-12-03T02:12:52Z",
+            "open_issues": 7136,
             "owner": "microsoft",
             "repo": "PowerToys",
-            "stars": 141645,
+            "stars": 141727,
             "topics": [
               "advanced-paste",
               "color-picker",
@@ -126,7 +126,7 @@
             "open_issues": 12,
             "owner": "N0I0C0K",
             "repo": "PowerTranslator",
-            "stars": 586,
+            "stars": 585,
             "topics": [
               "chinese-translation",
               "cmdpal",
@@ -153,7 +153,7 @@
             "id": 613023630,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-12-01T01:11:42Z",
+            "last_commit": "2026-12-02T22:02:15Z",
             "open_issues": 9,
             "owner": "bostrot",
             "repo": "PowerToysRunPluginWinget",
@@ -218,7 +218,7 @@
             "open_issues": 7,
             "owner": "CoreyHayward",
             "repo": "PowerToys-Run-ClipboardManager",
-            "stars": 244,
+            "stars": 243,
             "topics": []
           },
           "first_seen": "2026-08-28T16:59:34.387Z"
@@ -385,7 +385,7 @@
             "open_issues": 3,
             "owner": "CoreyHayward",
             "repo": "PowerToys-Run-InputTyper",
-            "stars": 122,
+            "stars": 121,
             "topics": [
               "input",
               "paste",
@@ -535,7 +535,7 @@
             "id": 974455756,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-23T01:44:27Z",
+            "last_commit": "2026-12-02T21:51:31Z",
             "open_issues": 0,
             "owner": "ruslanlap",
             "repo": "PowerToysRun-SpeedTest",
@@ -1308,7 +1308,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T23:19:44.968Z",
+    "last_updated": "2026-12-03T04:27:40.877Z",
     "original_repository_info": {
       "archived": false,
       "description": "🗂️🔎 Delightful PowerToys Run community plugins 🔌",
